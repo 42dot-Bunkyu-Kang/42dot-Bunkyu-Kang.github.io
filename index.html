@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        var k = "bunkyu-portfolio-theme";
+        try {
+          var s = localStorage.getItem(k);
+          var d = document.documentElement;
+          if (s === "light" || s === "dark") {
+            d.setAttribute("data-theme", s);
+          } else {
+            d.setAttribute(
+              "data-theme",
+              window.matchMedia("(prefers-color-scheme: dark)").matches
+                ? "dark"
+                : "light"
+            );
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of Bunkyu Kang — developer and builder."
+    />
+    <title>Bunkyu Kang | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="#hero">Bunkyu Kang</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+          <span class="nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Primary">
+          <ul class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <span class="theme-icon theme-icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon--moon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="hero" class="section hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <p class="hero-kicker">Hello, I’m</p>
+          <h1 class="hero-title">Bunkyu Kang</h1>
+          <p class="hero-intro">
+            I build thoughtful web experiences and enjoy turning ideas into
+            clear, usable interfaces. Welcome to my corner of the internet.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#projects">View work</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about">
+        <div class="container">
+          <h2 class="section-title">About</h2>
+          <p class="section-lead">
+            I’m a developer who cares about craft, accessibility, and
+            performance. I like collaborating with others and learning something
+            new on every project.
+          </p>
+          <div class="about-grid">
+            <div class="about-card">
+              <h3>Background</h3>
+              <p>
+                I’ve worked on everything from small landing pages to larger
+                applications, always aiming for code that is easy to read and
+                maintain.
+              </p>
+            </div>
+            <div class="about-card">
+              <h3>Focus</h3>
+              <p>
+                Front-end architecture, responsive design, and polished UX are
+                where I spend most of my energy day to day.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section skills">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-lead">
+            A snapshot of tools and technologies I use regularly.
+          </p>
+          <ul class="skill-list" aria-label="Skills">
+            <li class="skill-chip">HTML &amp; CSS</li>
+            <li class="skill-chip">JavaScript</li>
+            <li class="skill-chip">Responsive layout</li>
+            <li class="skill-chip">Git</li>
+            <li class="skill-chip">Web accessibility</li>
+            <li class="skill-chip">UI design</li>
+            <li class="skill-chip">Performance</li>
+            <li class="skill-chip">REST APIs</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects">
+        <div class="container">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-lead">
+            Selected work and experiments. Replace these with your real projects
+            when you’re ready.
+          </p>
+          <div class="project-grid">
+            <article class="project-card">
+              <div class="project-meta">
+                <span class="project-tag">Web</span>
+              </div>
+              <h3 class="project-title">Project Alpha</h3>
+              <p class="project-desc">
+                A placeholder for your first flagship project — describe the
+                problem, your role, and the outcome in a sentence or two.
+              </p>
+              <a class="project-link" href="#" aria-disabled="true">Details</a>
+            </article>
+            <article class="project-card">
+              <div class="project-meta">
+                <span class="project-tag">Tooling</span>
+              </div>
+              <h3 class="project-title">Project Beta</h3>
+              <p class="project-desc">
+                Another placeholder card. Link to a demo, repo, or case study
+                when you have something to share.
+              </p>
+              <a class="project-link" href="#" aria-disabled="true">Details</a>
+            </article>
+            <article class="project-card">
+              <div class="project-meta">
+                <span class="project-tag">Experiment</span>
+              </div>
+              <h3 class="project-title">Project Gamma</h3>
+              <p class="project-desc">
+                Side projects and experiments count too — use this slot for
+                something you’re proud of building.
+              </p>
+              <a class="project-link" href="#" aria-disabled="true">Details</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container contact-inner">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-lead contact-lead">
+            Have an idea or opportunity? I’d love to hear from you.
+          </p>
+          <p class="contact-email">
+            <a href="mailto:hello@example.com">hello@example.com</a>
+          </p>
+          <p class="contact-note">
+            Replace the email above with your own before publishing.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Bunkyu Kang. Built with HTML, CSS &amp; JS.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
